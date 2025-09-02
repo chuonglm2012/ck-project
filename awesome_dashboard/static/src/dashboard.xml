@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+
+    <t t-name="awesome_dashboard.AwesomeDashboard">
+        <div style="display:flex; align-items:center; justify-content:center; width:100%; height:100vh; background:#f7f7f7;">
+            <div t-ref="konva_container"/>
+        </div>
+    </t>
+
+</templates>

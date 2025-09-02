@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_location_editor_form" model="ir.ui.view">
+            <field name="name">location.editor.form</field>
+            <field name="model">location.editor.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Edit Location">
+                    <sheet>
+                        <group>
+                            <field name="name"/>
+                            <field name="location_id"/>
+                            <field name="color" widget="color_picker"/>
+                        </group>
+                        <footer>
+                            <button string="Save" type="object" name="action_save" class="btn-primary"/>
+                            <button string="Cancel" class="btn-secondary" special="cancel"/>
+                        </footer>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+    </data>
+</odoo>
